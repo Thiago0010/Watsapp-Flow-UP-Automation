@@ -376,8 +376,8 @@ export default function TrelloWhatsAppAutomation() {
           {/* Header with System Health */}
           <div className="flex justify-between items-center mb-6">
             <div>
-              <h1 className="text-2xl font-bold text-gray-800">Automação Empresarial Trello-WhatsApp</h1>
-              <p className="text-gray-600">Sistema profissional de follow-up com monitoramento em tempo real</p>
+              <h1 className="text-2xl font-bold text-gray-800">Automação Trello-WhatsApp</h1>
+              <p className="text-gray-600">Sistema de follow-up com monitoramento em tempo real</p>
             </div>
             <div className="flex items-center space-x-4">
               {/* System Health Indicators */}
@@ -607,7 +607,7 @@ export default function TrelloWhatsAppAutomation() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             {/* WhatsApp Connection */}
             <div className="bg-gray-50 p-4 rounded-lg">
-              <h2 className="font-semibold text-gray-700 mb-2">Conexão WhatsApp Enterprise</h2>
+              <h2 className="font-semibold text-gray-700 mb-2">Conexão WhatsApp </h2>
               <div className="text-center">
                 <div className="w-48 h-48 mx-auto border border-gray-300 rounded-lg flex items-center justify-center relative">
                   {connectionVerified ? (
@@ -625,7 +625,7 @@ export default function TrelloWhatsAppAutomation() {
                     />
                   ) : (
                     <div className="text-gray-500 text-center">
-                      <div className="w-16 h-16 mx-auto mb-2 text-4xl">📱</div>
+                      <div className="w-16 h-16 mx-auto mb-2 text-4xl"></div>
                       <p>Inicializar WhatsApp</p>
                       <p className="text-xs text-gray-500 mt-1">Clique no botão abaixo</p>
                     </div>
@@ -795,7 +795,7 @@ export default function TrelloWhatsAppAutomation() {
 
       {/* Footer */}
       <footer className="mt-8 text-center text-gray-500 text-sm">
-        <p>Sistema Empresarial de Automação WhatsApp-Trello | Versão Enterprise 2.0</p>
+        <p>Sistema de Automação WhatsApp-Trello | Versão Enterprise 2.0</p>
       </footer>
     </div>
   )
